@@ -7,6 +7,11 @@ function addNumber(n) {
   render();
 }
 
+function addRandom() {
+  bank.push(Math.floor(Math.random() * 100) + 1);
+  render();
+}
+
 function sortOne() {
   bank[0] % 2 === 0 ? evens.push(bank[0]) : odds.push(bank[0]);
   bank.splice(0, 1);
@@ -59,6 +64,15 @@ function buttonTwo() {
   return $buttonTwo;
 }
 
+function randomButton() {
+  const $random = document.createElement("button");
+  $random.innerHTML = `
+Add Random Number`;
+
+  $random.addEventListener("click", addRandom);
+  return $random;
+}
+
 function Bank() {
   const $bank = document.createElement("div");
   $bank.innerHTML = `
@@ -90,6 +104,7 @@ function render() {
     <h1>Odds and Events</h1>
     <div class ="top-line">
     <NumberForm></NumberForm>
+    <Random></Random>
     <ButtonOne></ButtonOne>
     <ButtonTwo></ButtonTwo>
     </div>
@@ -98,6 +113,7 @@ function render() {
     <Evens></Evens>
     `;
   $app.querySelector("NumberForm").replaceWith(numberForm());
+  $app.querySelector("Random").replaceWith(randomButton());
   $app.querySelector("ButtonOne").replaceWith(buttonOne());
   $app.querySelector("ButtonTwo").replaceWith(buttonTwo());
   $app.querySelector("Bank").replaceWith(Bank());
