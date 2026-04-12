@@ -37,7 +37,7 @@ function numberForm() {
   $form.innerHTML = `
     <label>
     Add a number to the bank
-    <input name="number" type="number" min="1"/>
+    <input name="number" type="text" min="0"/>
     </label>
     <button>Add number</button>
     `;
