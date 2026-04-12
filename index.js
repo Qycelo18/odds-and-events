@@ -4,17 +4,21 @@ let evens = [];
 
 function addNumber(n) {
   bank.push(n);
+  bank.sort((a, b) => a - b);
   render();
 }
 
 function addRandom() {
   bank.push(Math.floor(Math.random() * 100) + 1);
+  bank.sort((a, b) => a - b);
   render();
 }
 
 function sortOne() {
   bank[0] % 2 === 0 ? evens.push(bank[0]) : odds.push(bank[0]);
   bank.splice(0, 1);
+  odds.sort((a, b) => a - b);
+  evens.sort((a, b) => a - b);
   render();
 }
 
@@ -24,6 +28,8 @@ function sortAll() {
     bank[0] % 2 === 0 ? evens.push(bank[0]) : odds.push(bank[0]);
     bank.splice(0, 1);
   }
+  odds.sort((a, b) => a - b);
+  evens.sort((a, b) => a - b);
   render();
 }
 function numberForm() {
