@@ -1,0 +1,9 @@
+.storage {
+  border: 1px solid black;
+  height: 20px;
+}
+
+.top-line {
+  display: flex;
+  flex-direction: row;
+}
