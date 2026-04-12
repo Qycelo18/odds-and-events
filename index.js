@@ -54,6 +54,7 @@ function numberForm() {
 
 function buttonOne() {
   const $buttonOne = document.createElement("button");
+  $buttonOne.classList.add("sort-one");
   $buttonOne.innerHTML = `
  Sort 1`;
 
@@ -63,6 +64,7 @@ function buttonOne() {
 
 function buttonTwo() {
   const $buttonTwo = document.createElement("button");
+  $buttonTwo.classList.add("sort-all");
   $buttonTwo.innerHTML = `
  Sort All`;
 
@@ -72,6 +74,7 @@ function buttonTwo() {
 
 function randomButton() {
   const $random = document.createElement("button");
+  $random.classList.add("ran-num");
   $random.innerHTML = `
 Add Random Number`;
 

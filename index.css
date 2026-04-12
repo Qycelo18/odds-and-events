@@ -10,4 +10,37 @@
 }
 
 h1 {
+  color: white;
+  background-color: olive;
+  display: inline-block;
+}
+
+h2 {
+  color: white;
+  color: darkred;
+  display: inline-block;
+}
+
+button {
+  background-color: sienna;
+  border-color: sienna;
+  color: white;
+}
+
+.sort-one {
+  background-color: rgb(87, 147, 197);
+  border-color: rgb(87, 147, 197);
+  color: white;
+}
+
+.sort-all {
+  background-color: darkgoldenrod;
+  border-color: darkgoldenrod;
+  color: white;
+}
+
+.ran-num {
+  background-color: indianred;
+  border-color: indianred;
+  color: white;
 }
